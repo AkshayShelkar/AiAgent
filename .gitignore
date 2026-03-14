@@ -1,0 +1,11 @@
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+venv/
+
+# Ignore environment variables
+.env
+
+# Ignore OS files
+*.DS_Store
+Thumbs.db
